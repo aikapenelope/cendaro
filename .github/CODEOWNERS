@@ -1,0 +1,15 @@
+# ──────────────────────────────────────────────────────────────
+# CODEOWNERS — Cendaro ERP
+#
+# Defines REQUIRED reviewers for pull requests.
+# GitHub enforces that all matching CODEOWNERS must approve
+# before a PR can be merged into protected branches.
+#
+# Since this is the primary maintainer's repository, ALL code
+# changes require explicit approval from the repository owner.
+#
+# Docs: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+# ──────────────────────────────────────────────────────────────
+
+# Global rule: ALL files require owner approval
+* @jesusjosezapata99-jpg
